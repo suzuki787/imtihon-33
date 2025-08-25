@@ -1,0 +1,175 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+}
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+header{
+    margin: auto;
+    width: 1273px;
+height: 554px;
+background-color: #272C3D;
+}
+ul{
+display: flex;
+justify-content: space-around;
+align-items: center;
+gap: 40px   ;
+}
+li>a{
+    color: aliceblue;  
+padding: 30px;
+font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+ color: white;
+}
+
+a:focus{
+color: gold;
+
+}
+input{
+    background-color: #404864;
+    border: none;
+    position: relative;
+}
+
+.input{
+
+}
+.img{
+width: 28px ;
+height: 26px;
+background-color: #404864;
+position: relative;
+top: 7px;
+padding: 4px;
+}
+.text {
+
+
+
+}
+select{
+  
+
+    width: 165px;
+height: 30px;
+
+width: 165.49000549316406;
+height: 30;
+top: 20px;
+left: 1070.59px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 5px;
+
+
+}
+option{
+    font-family: Quantico;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    
+    background-color: black;
+    color: antiquewhite;
+    border-radius: 12px;
+
+}
+.container_main>h1{
+color: white;
+margin: auto;
+width: 274px;
+height: 68px;
+font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+main{
+width: 1274px;
+height: 554px;
+background-color: black;
+margin: auto;
+
+}
+.imglar{
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+}
+.main{
+display: flex;
+justify-content: first baseline;
+align-items: center;
+margin-left: 100px;
+
+}
+.main_textlar>h1{
+color: white;
+font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+width: 351px;
+height: 34px;
+position: relative;
+top: 100px;
+left: 100px;
+margin-bottom: -20px;
+}
+.Img{
+position: relative;
+top: 130px;
+
+margin-left: 70px   ;
+
+}
+.main-1{
+    margin: auto;
+background-color: #1B1E27;
+width: 1189px;
+height: 928px;
+
+}
+.main_textlar>p{
+color: white;
+padding: 290px;
+margin: 100px;
+position: relative;
+top: -500px  ;
+left: 100px;
+}
+span{
+    color: white;
+padding: 290px;
+margin: 1000px;
+position: relative;
+top: -880px  ;
+left: 100px;
+}
